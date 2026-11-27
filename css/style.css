@@ -1,4 +1,4 @@
-/* colors and fonts */
+﻿/* colors and fonts */
 :root {
     --primary-color: #2563eb;
     --primary-dark: #1d4ed8;
@@ -1119,4 +1119,155 @@ img {
     .service-grid-card {
         padding: 25px 15px;
     }
+}
+
+/* cv portfolio additions */
+.tech-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    margin: 3px 4px 3px 0;
+    font-size: 0.82rem;
+    font-weight: 500;
+    border-radius: 20px;
+    background: rgba(37, 99, 235, 0.1);
+    color: var(--primary-color);
+}
+
+.project-card {
+    border: none;
+    border-radius: 12px;
+    padding: 28px 24px;
+    background: var(--bg-white);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+    border-bottom: 3px solid var(--primary-color);
+}
+
+.project-card .project-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 12px;
+    background: rgba(37, 99, 235, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+}
+
+.project-card .project-icon i {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
+.project-card p {
+    color: var(--text-light);
+    font-size: 0.94rem;
+}
+
+.thesis-card {
+    background: var(--bg-white);
+    border-radius: 14px;
+    padding: 32px;
+    box-shadow: var(--shadow-md);
+    border-left: 5px solid var(--primary-color);
+}
+
+.thesis-card ul {
+    padding-left: 1.2rem;
+    margin-bottom: 0;
+    color: var(--text-light);
+}
+
+.thesis-card ul li {
+    margin-bottom: 8px;
+}
+
+.research-card {
+    background: var(--bg-white);
+    border-radius: 12px;
+    padding: 24px 26px;
+    box-shadow: var(--shadow-sm);
+    border-top: 3px solid var(--primary-color);
+    transition: var(--transition);
+    height: 100%;
+}
+
+.research-card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-4px);
+}
+
+.research-card h5 {
+    font-size: 1.05rem;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.research-card p {
+    color: var(--text-light);
+    font-size: 0.92rem;
+    margin-bottom: 10px;
+}
+
+.org-card {
+    background: var(--bg-white);
+    border-radius: 12px;
+    padding: 24px 20px;
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+    height: 100%;
+    transition: var(--transition);
+}
+
+.org-card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-4px);
+}
+
+.org-card i {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 12px;
+    display: inline-block;
+}
+
+.tech-pill-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 22px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background: var(--bg-white);
+    transition: var(--transition);
+    text-align: center;
+    height: 100%;
+}
+
+.tech-pill-card:hover {
+    box-shadow: var(--shadow-md);
+    border-color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+.tech-pill-card i {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    margin-bottom: 8px;
+}
+
+.tech-pill-card span {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-dark);
 }
